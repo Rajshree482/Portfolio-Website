@@ -57,7 +57,7 @@ export default function Contact({ onShowToast }) {
           <div className="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4">
             <div className="relative w-48 h-48 rounded-full border border-[#C79A7E] p-1.5 overflow-hidden bg-[#1B070B]">
               <img
-                src="/images/portrait.jpg"
+                src={`${import.meta.env.BASE_URL}images/portrait.jpg`}
                 alt="Rajshree Balsamant"
                 className="w-full h-full object-cover rounded-full mix-blend-luminosity hover:mix-blend-normal transition-all duration-700"
                 onError={(e) => {

@@ -146,7 +146,7 @@ export default function Hero() {
                   {/* Portrait or Fallback Monogram */}
                   {!imgError ? (
                     <img
-                      src="/images/portrait.jpg"
+                      src={`${import.meta.env.BASE_URL}images/portrait.jpg`}
                       alt="Rajshree Balsamant"
                       onError={() => setImgError(true)}
                       className="w-full h-full object-cover object-top mix-blend-luminosity hover:mix-blend-normal transition-all duration-700"
